@@ -4,7 +4,9 @@ import Link from "next/link";
 import { EvidenceCard } from "@/components/EvidenceCard";
 import { ClaimConfidenceBadge } from "@/components/ClaimConfidenceBadge";
 import { CitationList } from "@/components/CitationBadge";
+import { ShareLinkButton } from "@/components/ShareLinkButton";
 import { getEvidenceMany } from "@/lib/data";
+import { claimReviewUrl, expertsUrl } from "@/lib/shareLinks";
 import type { Expert, ValidationClaim } from "@/lib/types";
 
 export function ValidationPageClient({
@@ -18,6 +20,9 @@ export function ValidationPageClient({
 
   return (
     <div className="space-y-4">
+      <div className="flex flex-wrap items-center gap-2">
+        <ShareLinkButton url={claimReviewUrl(claim.id)} label="Share claim link" />
+      </div>
       <p className="text-sm text-slate-700">{claim.claim}</p>
       <div className="flex flex-wrap gap-2">
         <ClaimConfidenceBadge state={claim.confidence_state} />
@@ -36,11 +41,12 @@ export function ValidationPageClient({
       <h4 className="text-xs font-semibold uppercase text-slate-400">Mapped experts</h4>
       <ul className="text-sm text-slate-700">
         {experts.map((e) => (
-          <li key={e.id}>
-            <Link href="/experts" className="text-blue-700 hover:underline">
+          <li key={e.id} className="flex flex-wrap items-center gap-2">
+            <Link href={`/experts?expert=${e.id}`} className="text-blue-700 hover:underline">
               {e.name}
             </Link>
             — {e.affiliation}
+            <ShareLinkButton url={expertsUrl(e.id)} label="Share" />
           </li>
         ))}
       </ul>

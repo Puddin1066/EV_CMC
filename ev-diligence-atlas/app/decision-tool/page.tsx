@@ -6,7 +6,7 @@ export default function DecisionToolPage() {
     <div>
       <PageHeader
         title="Investor decision tool"
-        description="Weighted diligence checklist with transparent scoring breakdown. Deal-breaker criteria override percentage scores."
+        description="Weighted checklist with scoring breakdown. Answer criteria, then export an IC memo (.md) or follow workflow links to manufacturing, claims, and company comparables."
       />
       <InvestorChecklist />
     </div>

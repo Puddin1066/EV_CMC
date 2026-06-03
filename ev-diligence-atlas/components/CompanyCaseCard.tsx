@@ -2,12 +2,39 @@ import Link from "next/link";
 import { CitationList } from "./CitationBadge";
 import type { Company } from "@/lib/types";
 
-export function CompanyCaseCard({ company }: { company: Company }) {
+export function CompanyCaseCard({
+  company,
+  compareSelected,
+  onToggleCompare,
+}: {
+  company: Company;
+  compareSelected?: boolean;
+  onToggleCompare?: () => void;
+}) {
   return (
-    <article className="rounded-lg border border-slate-200 bg-white p-5">
-      <div className="flex flex-wrap items-center gap-2">
-        <h3 className="text-lg font-semibold text-slate-900">{company.name}</h3>
-        <span className="rounded bg-slate-100 px-2 py-0.5 text-xs text-slate-600">{company.era}</span>
+    <article
+      className={`rounded-lg border bg-white p-5 ${
+        compareSelected ? "border-blue-500 ring-2 ring-blue-200" : "border-slate-200"
+      }`}
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <h3 className="text-lg font-semibold text-slate-900">{company.name}</h3>
+          <span className="rounded bg-slate-100 px-2 py-0.5 text-xs text-slate-600">{company.era}</span>
+        </div>
+        {onToggleCompare && (
+          <button
+            type="button"
+            onClick={onToggleCompare}
+            className={`rounded px-2 py-1 text-xs font-medium ${
+              compareSelected
+                ? "bg-blue-900 text-white"
+                : "border border-slate-300 text-slate-700 hover:bg-slate-50"
+            }`}
+          >
+            {compareSelected ? "In compare" : "Compare"}
+          </button>
+        )}
       </div>
       <p className="mt-1 text-sm text-slate-500">{company.story_arc}</p>
       <p className="mt-1 text-xs font-medium text-slate-400">{company.product_type}</p>

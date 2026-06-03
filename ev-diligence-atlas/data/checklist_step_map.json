@@ -1,0 +1,32 @@
+[
+  {
+    "checklist_id": "cell_bank",
+    "manufacturing_step_ids": ["cell_bank", "cell_expansion"],
+    "claim_ids": ["ev_manufacturing_not_plug_and_play"],
+    "gap_summary": "Confirm MCB/WCB and controlled production state."
+  },
+  {
+    "checklist_id": "potency_assay",
+    "manufacturing_step_ids": ["release_testing"],
+    "claim_ids": ["potency_assay_ambiguity"],
+    "gap_summary": "Require mechanism-linked potency and release linkage."
+  },
+  {
+    "checklist_id": "closed_process",
+    "manufacturing_step_ids": ["purification", "sterile_fill", "clarification"],
+    "claim_ids": ["ev_manufacturing_not_plug_and_play", "isolation_defines_product"],
+    "gap_summary": "Closed process, isolation definition, and comparability plan."
+  },
+  {
+    "checklist_id": "indication_fit",
+    "manufacturing_step_ids": [],
+    "claim_ids": ["local_topical_more_practical"],
+    "gap_summary": "Validate delivery route vs systemic exposure."
+  },
+  {
+    "checklist_id": "red_flags",
+    "manufacturing_step_ids": [],
+    "claim_ids": ["exosome_clinic_regulatory_risk"],
+    "gap_summary": "Exclude unapproved clinic / non-IND positioning."
+  }
+]

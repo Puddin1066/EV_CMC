@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
 import { ExpertCard } from "@/components/ExpertCard";
 import { ExpertFilterBar } from "@/components/ExpertFilterBar";
 import { ReviewRequestGenerator } from "@/components/ReviewRequestGenerator";
@@ -14,12 +15,20 @@ export function ExpertsPageClient({
   experts: Expert[];
   categories: string[];
 }) {
+  const searchParams = useSearchParams();
   const [selected, setSelected] = useState<string | null>(null);
   const [activeExpert, setActiveExpert] = useState<string | null>(experts[0]?.id ?? null);
 
   const uniqueCategories = useMemo(() => [...new Set(categories)].sort(), [categories]);
   const filtered = filterExpertsByCategory(experts, selected);
   const expert = experts.find((e) => e.id === activeExpert);
+
+  useEffect(() => {
+    const id = searchParams.get("expert");
+    if (id && experts.some((e) => e.id === id)) {
+      setActiveExpert(id);
+    }
+  }, [searchParams, experts]);
 
   return (
     <div className="space-y-6">

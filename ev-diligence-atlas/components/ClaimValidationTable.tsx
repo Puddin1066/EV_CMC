@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { CitationList } from "./CitationBadge";
 import { ClaimConfidenceBadge } from "./ClaimConfidenceBadge";
+import { ShareLinkButton } from "./ShareLinkButton";
+import { claimReviewUrl } from "@/lib/shareLinks";
 import type { ValidationClaim } from "@/lib/types";
 
 export function ClaimValidationTable({ claims }: { claims: ValidationClaim[] }) {
@@ -15,6 +17,7 @@ export function ClaimValidationTable({ claims }: { claims: ValidationClaim[] }) 
             <th className="px-4 py-3">Uncertainty</th>
             <th className="px-4 py-3">Confidence</th>
             <th className="px-4 py-3">Sources</th>
+            <th className="px-4 py-3">Share</th>
           </tr>
         </thead>
         <tbody className="divide-y">
@@ -34,6 +37,9 @@ export function ClaimValidationTable({ claims }: { claims: ValidationClaim[] }) 
               </td>
               <td className="px-4 py-3 align-top">
                 <CitationList ids={c.citation_ids} />
+              </td>
+              <td className="px-4 py-3 align-top">
+                <ShareLinkButton url={claimReviewUrl(c.id)} />
               </td>
             </tr>
           ))}

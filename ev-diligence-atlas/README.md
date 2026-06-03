@@ -34,12 +34,31 @@ Open [http://localhost:3000](http://localhost:3000).
 | `/validation` | Claims, confidence, feedback log |
 | `/decision-tool` | Weighted investor checklist |
 
+## Workflow & export (W1–W7)
+
+| Feature | Description |
+|---------|-------------|
+| W1 | Checklist answers persist in `sessionStorage` for the browser session |
+| W2 | `checklist_step_map.json` drives pass/warn/fail highlights on `/manufacturing` |
+| W3 | **Export IC memo (.md)** from `/decision-tool` with score, deal-breakers, and links |
+| W4 | Post-checklist CTAs to manufacturing, validation, and companies |
+| W5 | Company tag filter, compare-two UI, `?compare=id1,id2`, compare memo export |
+| W6 | **Copy link** on claims (`/validation?claim=`) and experts (`/experts?expert=`) |
+| W7 | Expert outreach **Download packet (.md)** on `/experts` |
+
+Optional env for absolute URLs in exports:
+
+```bash
+NEXT_PUBLIC_SITE_URL=https://ev-diligence-atlas.vercel.app
+```
+
 ## Data model
 
 All facts render from JSON — not hard-coded in components.
 
 - `data/evidence_library.json` — sources with `url`, `doi`, `source_tier`, `supports_claims`
 - `data/validation_claims.json` — claims with `citation_ids` and confidence states
+- `data/checklist_step_map.json` — checklist criteria → manufacturing steps and claims
 - `data/experts.json` — candidate reviewers (`status`: not_contacted)
 - `data/expert_feedback_log.json` — seed example marked `"source": "seed_example"`
 
@@ -57,7 +76,7 @@ Confidence states: `preliminary` → `evidence-backed` → `expert-reviewed` →
 npm run build
 ```
 
-Connect the `ev-diligence-atlas` directory to Vercel; no environment variables required for MVP.
+Connect the `ev-diligence-atlas` directory to Vercel. Set `NEXT_PUBLIC_SITE_URL` to your production URL for share/export links (defaults to the deployed atlas URL).
 
 ## Future: Supabase
 

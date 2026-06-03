@@ -12,6 +12,7 @@ import revisionHistory from "@/data/revision_history.json";
 import manufacturingSteps from "@/data/manufacturing_steps.json";
 import investabilityGates from "@/data/investability_gates.json";
 import checklistCriteria from "@/data/checklist_criteria.json";
+import checklistStepMap from "@/data/checklist_step_map.json";
 import useCases from "@/data/use_cases.json";
 import expertOutreachTemplates from "@/data/expert_outreach_templates.json";
 import validationQuestions from "@/data/validation_questions.json";
@@ -32,6 +33,7 @@ import type {
   ValidationClaim,
   ClaimExpertMap,
   ChecklistCriterion,
+  ChecklistStepMap,
 } from "./types";
 
 export const data = {
@@ -49,6 +51,7 @@ export const data = {
   manufacturing: manufacturingSteps as ManufacturingStep[],
   gates: investabilityGates as InvestabilityGate[],
   checklist: checklistCriteria as ChecklistCriterion[],
+  checklistStepMap: checklistStepMap as ChecklistStepMap[],
   useCases: useCases as UseCase[],
   outreachTemplates: expertOutreachTemplates as Record<string, string>,
   validationQuestions: validationQuestions as Record<string, string[]>,

@@ -1,7 +1,14 @@
+import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
 import { SectionCard } from "@/components/SectionCard";
 import { CitationList } from "@/components/CitationBadge";
-import { data } from "@/lib/data";
+import { data, getEvidenceMany } from "@/lib/data";
+
+const ISEV_REGULATORY_IDS = [
+  "isev-clinical-trials-2015",
+  "isev-regulatory-task-force",
+  "isev-tra-2025",
+] as const;
 
 export default function RegulatoryPage() {
   return (
@@ -55,7 +62,24 @@ export default function RegulatoryPage() {
       </SectionCard>
 
       <SectionCard title="ISEV regulatory resources" className="mt-6">
-        <CitationList ids={["isev-clinical-trials-2015", "isev-regulatory-task-force", "isev-tra-2025"]} />
+        <p className="text-sm text-slate-700">
+          ISEV guidance complements FDA: how EV trials, potency, and agency engagement are usually
+          framed. Not a substitute for IND advice or company-specific regulatory counsel.
+        </p>
+        <ul className="mt-3 list-inside list-disc space-y-1 text-sm text-slate-700">
+          {getEvidenceMany([...ISEV_REGULATORY_IDS]).map((e) => (
+            <li key={e.id}>
+              <Link
+                href={e.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-700 hover:underline"
+              >
+                {e.title} ({e.year})
+              </Link>
+            </li>
+          ))}
+        </ul>
       </SectionCard>
     </div>
   );

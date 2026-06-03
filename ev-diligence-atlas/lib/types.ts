@@ -176,6 +176,13 @@ export interface ChecklistCriterion {
   deal_breaker?: boolean;
 }
 
+export interface ChecklistStepMap {
+  checklist_id: string;
+  manufacturing_step_ids: string[];
+  claim_ids: string[];
+  gap_summary: string;
+}
+
 export interface UseCase {
   id: string;
   use_case: string;
