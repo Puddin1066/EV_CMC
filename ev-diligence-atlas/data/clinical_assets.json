@@ -34,5 +34,29 @@
     "nct_id": "NCT04173650",
     "practicality_tier": "Moderate",
     "citation_ids": ["nct04173650", "aegle-agle102-pr"]
+  },
+  {
+    "id": "pep-dfu",
+    "program": "PEP-TISSEEL",
+    "sponsor": "RION",
+    "indication": "Diabetic foot ulcers",
+    "delivery_route": "Topical",
+    "phase": "Phase 2a",
+    "status": "Enrolling complete",
+    "nct_id": "NCT06319287",
+    "practicality_tier": "Moderate",
+    "citation_ids": ["nct06319287", "rion-pep-phase2-complete"]
+  },
+  {
+    "id": "ab126-stroke",
+    "program": "AB126",
+    "sponsor": "Aruna Bio",
+    "indication": "Acute ischemic stroke (post-thrombectomy)",
+    "delivery_route": "Intravenous",
+    "phase": "Phase 1b/2a",
+    "status": "IND cleared",
+    "nct_id": null,
+    "practicality_tier": "Moderate-low",
+    "citation_ids": ["aruna-ind-ab126-2024", "aruna-ab126-platform"]
   }
 ]

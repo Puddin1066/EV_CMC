@@ -79,7 +79,7 @@ export default function DashboardPage() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {[
             { href: "/timeline", label: "10-year field evolution", desc: "2015–2026" },
-            { href: "/companies", label: "Company lessons", desc: "Codiak, Capricor, Aegle, Evox" },
+            { href: "/companies", label: "Company lessons", desc: "9 cited case studies" },
             { href: "/validation", label: "Claim validation", desc: "Human-in-the-loop" },
             { href: "/evidence", label: "Evidence library", desc: "Linked citations & URLs" },
             { href: "/decision-tool", label: "Investor checklist", desc: "Weighted scoring" },

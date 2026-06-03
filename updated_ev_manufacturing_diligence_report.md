@@ -44,6 +44,11 @@ Venture conclusion: EV manufacturing is no longer impossible, but it is still a 
 | Capricor / deramiocel adjacency | Paracrine and EV-mediated biology may be clinically relevant, but late-stage products still face conventional evidence and CMC review risk. |
 | Aegle Therapeutics | Local rare-disease wound and dermatology applications may be more practical than broad systemic regenerative claims. |
 | Evox / engineered delivery | Engineered EV delivery is scientifically compelling but must compete with LNPs, AAV, viral vectors, conjugates, and other delivery systems. |
+| Direct Biologics (ExoFlo) | Phase 3 systemic MSC-EV for ARDS tests whether IV EV products can meet potency and mortality endpoints at scale. |
+| Aruna Bio (AB126) | Neural-derived exosome IND for stroke highlights CNS delivery opportunity and cGMP manufacturing burden. |
+| RION (PEP) | Platelet-derived purified topical EVs pursuing wound/DFU path toward BLA. |
+| Carmine Therapeutics | RBC-derived engineered EVs (REGENT) offer alternative source cell and non-viral gene delivery vs AAV. |
+| Anjarium Biosciences | Hybridosome platform illustrates hybrid EV–synthetic delivery competition. |
 
 ## 5. Regulatory and commercial reality
 Therapeutic exosome or EV products used to treat disease should be assumed to require IND-enabled development, GMP manufacturing, and conventional biologics-level regulatory scrutiny. Cash-pay exosome clinics and vague 361 HCT/P-like positioning are not a credible venture pathway for therapeutic claims.

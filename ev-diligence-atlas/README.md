@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | `/` | Executive dashboard, investability gates, top risks |
 | `/timeline` | 2015–2026 field evolution |
 | `/manufacturing` | Clickable CMC process map |
-| `/companies` | Case studies (Codiak, Capricor, Aegle, Evox) |
+| `/companies` | Case studies (9 companies with linked citations) |
 | `/clinical` | Program tracker with NCT links |
 | `/regulatory` | FDA posture and use-case matrix |
 | `/evidence` | Searchable citation library with URLs |

@@ -4,22 +4,22 @@
     "name": "Codiak Biosciences",
     "story_arc": "Engineered exosome platform (engEx) for oncology and beyond",
     "product_type": "Engineered exosomes",
-    "lesson": "Platform promise plus early signals may not overcome CMC complexity, oncology cost, and financing timelines.",
+    "lesson": "Platform promise plus early signals may not overcome CMC complexity, oncology cost, and financing timelines. engEx-AAV assets later acquired by Evox.",
     "failure_or_constraint_tags": ["platform", "oncology", "CMC", "financing"],
     "era": "2022–2024",
     "linked_claims": ["ev_manufacturing_not_plug_and_play"],
-    "citation_ids": ["codiak-ch11-2023", "codiak-press-ch11", "codiak-bankruptcy-context"]
+    "citation_ids": ["codiak-ch11-2023", "codiak-press-ch11", "codiak-bankruptcy-context", "evox-codiak-engex-acquisition"]
   },
   {
     "id": "capricor",
     "name": "Capricor Therapeutics",
     "story_arc": "Cell therapy with paracrine/EV-mediated mechanism (deramiocel)",
     "product_type": "Allogeneic cardiosphere-derived cells",
-    "lesson": "Paracrine and EV-mediated biology may be clinically relevant, but late-stage products still face conventional evidence and CMC review risk.",
+    "lesson": "Paracrine and EV-mediated biology may be clinically relevant, but late-stage products still face conventional evidence and CMC review risk (CRL, resubmission).",
     "failure_or_constraint_tags": ["regulatory", "CMC", "cell_therapy"],
     "era": "2024–2026",
     "linked_claims": [],
-    "citation_ids": ["capricor-bla-2024", "capricor-crl-2025"]
+    "citation_ids": ["capricor-bla-2024", "capricor-crl-2025", "capricor-pdufa-2026"]
   },
   {
     "id": "aegle",
@@ -35,12 +35,67 @@
   {
     "id": "evox",
     "name": "Evox Therapeutics",
-    "story_arc": "Engineered EV delivery (DeliverEX / ExoEdit)",
+    "story_arc": "Engineered EV delivery (DeliverEX / ExoEdit); acquired Codiak engEx-AAV",
     "product_type": "Engineered EV drug delivery",
-    "lesson": "Engineered EV delivery is scientifically compelling but must compete with LNPs, AAV, viral vectors, and conjugates.",
+    "lesson": "Engineered EV delivery is scientifically compelling but must compete with LNPs, AAV, and conjugates. Platform consolidation after Codiak illustrates capital and IP dynamics.",
     "failure_or_constraint_tags": ["engineered", "delivery", "capital_intensive"],
     "era": "2024–2026",
     "linked_claims": ["engineered_ev_vs_lnp"],
-    "citation_ids": ["evox-deliverex", "evox-biorxiv-mrna-lnp"]
+    "citation_ids": ["evox-deliverex", "evox-biorxiv-mrna-lnp", "evox-codiak-engex-acquisition"]
+  },
+  {
+    "id": "direct-biologics",
+    "name": "Direct Biologics",
+    "story_arc": "Late-stage allogeneic MSC-EV (ExoFlo) for systemic ARDS",
+    "product_type": "Bone marrow MSC-derived EV (ExoFlo)",
+    "lesson": "One of few industry-sponsored Phase 3 EV programs—systemic IV delivery raises the bar on dose, potency linkage, and mortality endpoints vs local approaches.",
+    "failure_or_constraint_tags": ["systemic", "phase_3", "CMC", "potency"],
+    "era": "2020–2026",
+    "linked_claims": ["potency_assay_ambiguity", "ev_manufacturing_not_plug_and_play"],
+    "citation_ids": ["nct05354141", "direct-biologics-exoflo-press"]
+  },
+  {
+    "id": "aruna-bio",
+    "name": "Aruna Bio",
+    "story_arc": "Neural stem cell-derived exosome (AB126) for stroke and CNS",
+    "product_type": "Unmodified neural-derived EV",
+    "lesson": "CNS delivery is a differentiated bet but demands rigorous BBB, potency, and cGMP narratives; first neurological exosome IND clearance is a milestone, not proof of efficacy.",
+    "failure_or_constraint_tags": ["CNS", "platform", "GMP"],
+    "era": "2024–2026",
+    "linked_claims": ["potency_assay_ambiguity"],
+    "citation_ids": ["aruna-ind-ab126-2024", "aruna-ab126-platform"]
+  },
+  {
+    "id": "rion",
+    "name": "RION",
+    "story_arc": "Platelet-derived Purified Exosome Product (PEP) for chronic wounds",
+    "product_type": "Lyophilized platelet-derived EV (PEP)",
+    "lesson": "Defined platelet-source EV product with topical/local clinical path and explicit BLA ambition—illustrates purification and wound-care commercialization distinct from MSC-CM models.",
+    "failure_or_constraint_tags": ["local_delivery", "purification", "GMP"],
+    "era": "2020–2026",
+    "linked_claims": ["local_topical_more_practical"],
+    "citation_ids": ["rion-pep-phase2-complete", "nct06319287", "nct04664738"]
+  },
+  {
+    "id": "carmine",
+    "name": "Carmine Therapeutics",
+    "story_arc": "RBCEV non-viral gene therapy (REGENT platform)",
+    "product_type": "Engineered red blood cell EV",
+    "lesson": "Alternative source cell (RBC) enables scalable EV production without nucleated-cell DNA risk; must still prove clinical superiority vs AAV/LNP in target tissues.",
+    "failure_or_constraint_tags": ["engineered", "source_cell", "platform"],
+    "era": "2018–2026",
+    "linked_claims": ["engineered_ev_vs_lnp"],
+    "citation_ids": ["carmine-rbcev-nature-2018", "carmine-takeda-collab"]
+  },
+  {
+    "id": "anjarium",
+    "name": "Anjarium Biosciences",
+    "story_arc": "Hybridosome EV + synthetic nanoparticle fusion for gene delivery",
+    "product_type": "Hybridosome delivery platform",
+    "lesson": "EV therapeutics compete with hybrid delivery constructs, not only native exosomes—loading efficiency and manufacturability are central investor questions.",
+    "failure_or_constraint_tags": ["engineered", "delivery", "platform"],
+    "era": "2021–2026",
+    "linked_claims": ["engineered_ev_vs_lnp"],
+    "citation_ids": ["anjarium-hybridosome-series-a"]
   }
 ]
