@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gate-cell-bank",
+    "title": "Defined source cell & cell bank",
+    "description": "Master/working cell bank with controlled production state.",
+    "linked_steps": ["cell_bank", "cell_expansion"],
+    "linked_claims": ["ev_manufacturing_not_plug_and_play"],
+    "citation_ids": ["gimona-2017-manufacturing", "ahn-2022-manufacturing"]
+  },
+  {
+    "id": "gate-potency",
+    "title": "Mechanism-linked potency assay",
+    "description": "Fit-for-purpose potency tied to intended mechanism in the target indication.",
+    "linked_steps": ["release_testing"],
+    "linked_claims": ["potency_assay_ambiguity"],
+    "citation_ids": ["willis-2017-potency", "isev-regulatory-task-force"]
+  },
+  {
+    "id": "gate-process",
+    "title": "Scalable closed manufacturing",
+    "description": "Closed, reproducible process with defined isolation and release strategy.",
+    "linked_steps": ["purification", "sterile_fill"],
+    "linked_claims": ["ev_manufacturing_not_plug_and_play", "isolation_defines_product"],
+    "citation_ids": ["ahn-2022-manufacturing"]
+  },
+  {
+    "id": "gate-indication",
+    "title": "Indication with delivery advantage",
+    "description": "Local/targeted delivery or clear advantage vs cells, proteins, LNPs, or gene therapy.",
+    "linked_steps": [],
+    "linked_claims": ["local_topical_more_practical", "engineered_ev_vs_lnp"],
+    "citation_ids": ["aegle-agle102-pr", "nct04173650"]
+  }
+]

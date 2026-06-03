@@ -1,0 +1,107 @@
+[
+  {
+    "id": "cell_bank",
+    "step": "Cell bank creation",
+    "order": 1,
+    "diligence_questions": [
+      "Is there a master cell bank and working cell bank?",
+      "Autologous or allogeneic?",
+      "Primary or immortalized/engineered line?"
+    ],
+    "typical_failure_modes": ["Undefined cell identity", "No MCB/WCB traceability", "Uncontrolled genetic drift"],
+    "citation_ids": ["gimona-2017-manufacturing", "ahn-2022-manufacturing"],
+    "expert_categories": ["GMP manufacturing", "MSC-EV biology"]
+  },
+  {
+    "id": "cell_expansion",
+    "step": "Cell expansion",
+    "order": 2,
+    "diligence_questions": [
+      "2D flasks, multilayer, hollow-fiber, stirred-tank, or fixed-bed?",
+      "Serum-free? Xeno-free?"
+    ],
+    "typical_failure_modes": ["Passage drift", "Serum carryover", "Inconsistent confluence"],
+    "citation_ids": ["ahn-2022-manufacturing"],
+    "expert_categories": ["GMP manufacturing"]
+  },
+  {
+    "id": "ev_production",
+    "step": "EV production phase",
+    "order": 3,
+    "diligence_questions": [
+      "Are cells stressed, differentiated, transfected, loaded, or engineered?",
+      "Is the production state controlled?"
+    ],
+    "typical_failure_modes": ["Uncontrolled stress response", "Batch-to-batch cargo shift"],
+    "citation_ids": ["ahn-2022-manufacturing", "willis-2017-potency"],
+    "expert_categories": ["MSC-EV biology", "Engineered EV delivery"]
+  },
+  {
+    "id": "harvest",
+    "step": "Harvest",
+    "order": 4,
+    "diligence_questions": [
+      "How often is conditioned media collected?",
+      "Is viability monitored?",
+      "Are apoptotic bodies excluded?"
+    ],
+    "typical_failure_modes": ["Apoptotic body contamination", "Over-harvest cytotoxicity"],
+    "citation_ids": ["willis-2017-potency", "misev2023"],
+    "expert_categories": ["EV characterization"]
+  },
+  {
+    "id": "clarification",
+    "step": "Clarification and concentration",
+    "order": 5,
+    "diligence_questions": [
+      "How are cells/debris removed and EVs concentrated?"
+    ],
+    "typical_failure_modes": ["Product loss", "Aggregate formation"],
+    "citation_ids": ["ahn-2022-manufacturing"],
+    "expert_categories": ["GMP manufacturing"]
+  },
+  {
+    "id": "purification",
+    "step": "Purification",
+    "order": 6,
+    "diligence_questions": [
+      "SEC, TFF, ion exchange, affinity capture, chromatography, or hybrid process?"
+    ],
+    "typical_failure_modes": ["Wrong fraction enriched", "Lipoprotein co-purification"],
+    "citation_ids": ["willis-2017-potency", "misev2023"],
+    "expert_categories": ["EV characterization", "GMP manufacturing"]
+  },
+  {
+    "id": "sterile_fill",
+    "step": "Sterile filtration / fill",
+    "order": 7,
+    "diligence_questions": [
+      "Can sterility be achieved without unacceptable product loss?"
+    ],
+    "typical_failure_modes": ["Filter fouling", "Loss of bioactivity"],
+    "citation_ids": ["gimona-2017-manufacturing"],
+    "expert_categories": ["GMP manufacturing"]
+  },
+  {
+    "id": "formulation",
+    "step": "Formulation and stability",
+    "order": 8,
+    "diligence_questions": [
+      "Buffer, cryoprotectant, lyophilization potential, freeze-thaw tolerance, potency retention?"
+    ],
+    "typical_failure_modes": ["Potency loss on freeze-thaw", "Aggregation"],
+    "citation_ids": ["ahn-2022-manufacturing", "gimona-2017-manufacturing"],
+    "expert_categories": ["GMP manufacturing"]
+  },
+  {
+    "id": "release_testing",
+    "step": "Release testing",
+    "order": 9,
+    "diligence_questions": [
+      "Sterility, endotoxin, mycoplasma, residual DNA, particle count, protein/RNA markers, potency?"
+    ],
+    "typical_failure_modes": ["Decorative potency assay", "Identity markers not linked to MOA"],
+    "citation_ids": ["willis-2017-potency", "isev-regulatory-task-force"],
+    "expert_categories": ["Potency assay development", "Regulatory / ATMP"]
+  }
+]

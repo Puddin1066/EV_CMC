@@ -1,0 +1,62 @@
+[
+  {
+    "id": "era-2015-2017",
+    "era": "2015–2017",
+    "year_start": 2015,
+    "year_end": 2017,
+    "field_state": "EVs framed as safer cell-free substitutes for MSCs and other therapeutic cells",
+    "manufacturing_reality": "Mostly ultracentrifugation, conditioned media, variable research-grade workflows",
+    "venture_interpretation": "Interesting science, poor product definition",
+    "hype_risk_level": "medium",
+    "citation_ids": ["willis-2017-potency"],
+    "linked_company_ids": []
+  },
+  {
+    "id": "era-2018-2020",
+    "era": "2018–2020",
+    "year_start": 2018,
+    "year_end": 2020,
+    "field_state": "MISEV guidance and more rigorous characterization",
+    "manufacturing_reality": "Movement toward TFF, SEC, closed culture systems",
+    "venture_interpretation": "Translation begins, but CMC risk becomes obvious",
+    "hype_risk_level": "low",
+    "citation_ids": ["misev2018", "gimona-2017-manufacturing"],
+    "linked_company_ids": []
+  },
+  {
+    "id": "era-2020-2022",
+    "era": "2020–2022",
+    "year_start": 2020,
+    "year_end": 2022,
+    "field_state": "COVID-era hype and unapproved exosome clinics; legitimate engineered EV companies advance",
+    "manufacturing_reality": "Need for sterility, viral safety, release assays, potency, identity, purity",
+    "venture_interpretation": "Regulatory scrutiny rises; exosome marketing becomes a red flag",
+    "hype_risk_level": "high",
+    "citation_ids": ["fda-exosome-notification-2019", "fda-exosome-alert-2019", "cdc-stem-cell-exosome"],
+    "linked_company_ids": []
+  },
+  {
+    "id": "era-2022-2024",
+    "era": "2022–2024",
+    "year_start": 2022,
+    "year_end": 2024,
+    "field_state": "Codiak failure cools engineered exosome platform enthusiasm",
+    "manufacturing_reality": "Better analytics, persistent batch heterogeneity and potency problems",
+    "venture_interpretation": "Survivors need narrow indications and disciplined CMC",
+    "hype_risk_level": "medium",
+    "citation_ids": ["codiak-ch11-2023", "codiak-press-ch11", "willis-2017-potency"],
+    "linked_company_ids": ["codiak"]
+  },
+  {
+    "id": "era-2024-2026",
+    "era": "2024–2026",
+    "year_start": 2024,
+    "year_end": 2026,
+    "field_state": "Field shifts toward EVs as biologics/platforms rather than generic regenerative products",
+    "manufacturing_reality": "Increasing focus on bioreactors, cell banking, defined media, orthogonal characterization",
+    "venture_interpretation": "Selective opportunity, not broad platform euphoria",
+    "hype_risk_level": "low",
+    "citation_ids": ["ahn-2022-manufacturing", "misev2023", "isev-tra-2025"],
+    "linked_company_ids": ["aegle", "evox", "capricor"]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "modality": "Therapeutic EV / exosome",
+    "cogs_maturity": 3,
+    "regulatory_maturity": 4,
+    "delivery_flexibility": 7,
+    "clinical_validation": 3,
+    "notes": "CMC-heavy; limited late-stage validation; local delivery more tractable.",
+    "citation_ids": ["ahn-2022-manufacturing", "fda-consumer-exosomes"]
+  },
+  {
+    "modality": "LNP (RNA)",
+    "cogs_maturity": 8,
+    "regulatory_maturity": 9,
+    "delivery_flexibility": 6,
+    "clinical_validation": 9,
+    "notes": "Approved RNA platforms; hepatic tropism limits extrahepatic claims.",
+    "citation_ids": ["evox-biorxiv-mrna-lnp"]
+  },
+  {
+    "modality": "AAV gene therapy",
+    "cogs_maturity": 7,
+    "regulatory_maturity": 8,
+    "delivery_flexibility": 5,
+    "clinical_validation": 8,
+    "notes": "Mature regulatory path; immunogenicity and manufacturing scale challenges.",
+    "citation_ids": []
+  },
+  {
+    "modality": "MSC cell therapy",
+    "cogs_maturity": 6,
+    "regulatory_maturity": 6,
+    "delivery_flexibility": 5,
+    "clinical_validation": 6,
+    "notes": "EV biology often paracrine; cells vs EV product definition differs.",
+    "citation_ids": ["gimona-2017-manufacturing", "capricor-bla-2024"]
+  },
+  {
+    "modality": "Recombinant protein / antibody",
+    "cogs_maturity": 9,
+    "regulatory_maturity": 10,
+    "delivery_flexibility": 4,
+    "clinical_validation": 10,
+    "notes": "Benchmark for manufacturability and regulatory clarity.",
+    "citation_ids": []
+  }
+]

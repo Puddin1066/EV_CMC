@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cell_source_variability",
+    "bottleneck": "Cell source variability",
+    "why_it_matters": "Different source cells produce different vesicle populations",
+    "practical_implication": "Product quality begins with cell banking and culture control",
+    "severity": 9,
+    "tractability": 6,
+    "linked_steps": ["cell_bank", "ev_production"],
+    "linked_claims": ["ev_manufacturing_not_plug_and_play"],
+    "citation_ids": ["gimona-2017-manufacturing", "ahn-2022-manufacturing"]
+  },
+  {
+    "id": "culture_condition_sensitivity",
+    "bottleneck": "Culture-condition sensitivity",
+    "why_it_matters": "Hypoxia, passage number, density, media, and shear change cargo",
+    "practical_implication": "Same cells do not guarantee same drug",
+    "severity": 8,
+    "tractability": 5,
+    "linked_steps": ["cell_expansion", "ev_production"],
+    "linked_claims": ["ev_manufacturing_not_plug_and_play"],
+    "citation_ids": ["ahn-2022-manufacturing", "willis-2017-potency"]
+  },
+  {
+    "id": "low_yield",
+    "bottleneck": "Low yield",
+    "why_it_matters": "Native EV secretion may be modest relative to therapeutic dose requirements",
+    "practical_implication": "Scale-up can become expensive and facility-intensive",
+    "severity": 8,
+    "tractability": 4,
+    "linked_steps": ["ev_production", "harvest", "clarification"],
+    "linked_claims": ["ev_manufacturing_not_plug_and_play"],
+    "citation_ids": ["ahn-2022-manufacturing"]
+  },
+  {
+    "id": "isolation_defines_product",
+    "bottleneck": "Isolation method bias",
+    "why_it_matters": "TFF, SEC, UC, precipitation, and affinity capture enrich different fractions",
+    "practical_implication": "Process defines the product",
+    "severity": 9,
+    "tractability": 5,
+    "linked_steps": ["purification"],
+    "linked_claims": ["isolation_defines_product"],
+    "citation_ids": ["willis-2017-potency", "misev2023"]
+  },
+  {
+    "id": "heterogeneity",
+    "bottleneck": "Heterogeneity",
+    "why_it_matters": "Preparations may contain multiple EV types, aggregates, lipoproteins, and contaminants",
+    "practical_implication": "Identity and purity are hard to prove",
+    "severity": 9,
+    "tractability": 4,
+    "linked_steps": ["purification", "release_testing"],
+    "linked_claims": ["potency_assay_ambiguity"],
+    "citation_ids": ["willis-2017-potency", "misev2023"]
+  },
+  {
+    "id": "potency_assay_ambiguity",
+    "bottleneck": "Potency assay ambiguity",
+    "why_it_matters": "EV function may be anti-inflammatory, pro-angiogenic, immune-modulating, or delivery-mediated",
+    "practical_implication": "Weak potency assays are a regulatory and investor warning sign",
+    "severity": 10,
+    "tractability": 3,
+    "linked_steps": ["release_testing"],
+    "linked_claims": ["potency_assay_ambiguity"],
+    "citation_ids": ["willis-2017-potency", "isev-regulatory-task-force"]
+  },
+  {
+    "id": "storage_stability",
+    "bottleneck": "Storage and stability",
+    "why_it_matters": "Freeze-thaw, aggregation, and cargo degradation may alter function",
+    "practical_implication": "Cold chain and release testing matter",
+    "severity": 7,
+    "tractability": 6,
+    "linked_steps": ["formulation", "release_testing"],
+    "linked_claims": [],
+    "citation_ids": ["ahn-2022-manufacturing", "gimona-2017-manufacturing"]
+  },
+  {
+    "id": "dose_definition",
+    "bottleneck": "Dose definition",
+    "why_it_matters": "Particle count, protein, RNA, and biological activity may not correlate",
+    "practical_implication": "Dosing can become scientifically squishy",
+    "severity": 8,
+    "tractability": 4,
+    "linked_steps": ["release_testing"],
+    "linked_claims": ["potency_assay_ambiguity"],
+    "citation_ids": ["willis-2017-potency", "misev2023"]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  { "claim_id": "potency_assay_ambiguity", "expert_ids": ["kenneth-witwer", "mario-gimona", "stella-kourembanas", "clotilde-thery"], "priority": "High" },
+  { "claim_id": "local_topical_more_practical", "expert_ids": ["stella-kourembanas", "mario-gimona"], "priority": "Medium" },
+  { "claim_id": "engineered_ev_vs_lnp", "expert_ids": ["samir-el-andaloussi"], "priority": "High" },
+  { "claim_id": "exosome_clinic_regulatory_risk", "expert_ids": ["kenneth-witwer"], "priority": "Low" },
+  { "claim_id": "ev_manufacturing_not_plug_and_play", "expert_ids": ["mario-gimona", "eva-rohde"], "priority": "High" },
+  { "claim_id": "isolation_defines_product", "expert_ids": ["kenneth-witwer", "clotilde-thery"], "priority": "Medium" }
+]

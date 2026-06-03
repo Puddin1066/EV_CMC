@@ -1,0 +1,74 @@
+[
+  {
+    "id": "potency_assay_ambiguity",
+    "claim": "Potency assay ambiguity remains one of the central bottlenecks in therapeutic EV development.",
+    "evidence_strength": "High",
+    "expert_validation_status": "pending",
+    "uncertainty_level": "Medium",
+    "confidence_state": "evidence-backed",
+    "revision_status": "preliminary",
+    "why_it_matters": "Without a mechanism-linked potency assay, batch release and comparability are weakened.",
+    "recommended_expert_categories": ["EV characterization", "GMP manufacturing", "Potency assay development"],
+    "citation_ids": ["willis-2017-potency", "gimona-2017-manufacturing", "isev-regulatory-task-force"]
+  },
+  {
+    "id": "local_topical_more_practical",
+    "claim": "Local and topical EV applications may be more practical than broad systemic regenerative EV therapy.",
+    "evidence_strength": "Medium",
+    "expert_validation_status": "pending",
+    "uncertainty_level": "Low-medium",
+    "confidence_state": "evidence-backed",
+    "revision_status": "preliminary",
+    "why_it_matters": "Delivery route and exposure drive CMC burden and clinical feasibility.",
+    "recommended_expert_categories": ["Clinical translation", "Regulatory / ATMP"],
+    "citation_ids": ["aegle-agle102-pr", "nct04173650", "gimona-2017-manufacturing"]
+  },
+  {
+    "id": "engineered_ev_vs_lnp",
+    "claim": "Engineered EV delivery platforms must demonstrate clear advantage over LNP, AAV, and other established delivery modalities.",
+    "evidence_strength": "High",
+    "expert_validation_status": "pending",
+    "uncertainty_level": "Medium",
+    "confidence_state": "preliminary",
+    "revision_status": "preliminary",
+    "why_it_matters": "Capital and development timelines require differentiated delivery economics and biodistribution.",
+    "recommended_expert_categories": ["Drug delivery", "Engineered EV delivery"],
+    "citation_ids": ["evox-deliverex", "evox-biorxiv-mrna-lnp"]
+  },
+  {
+    "id": "exosome_clinic_regulatory_risk",
+    "claim": "Unapproved exosome clinic products carry significant regulatory and patient-safety risk and are not a credible venture pathway.",
+    "evidence_strength": "High",
+    "expert_validation_status": "documented",
+    "uncertainty_level": "Low",
+    "confidence_state": "evidence-backed",
+    "revision_status": "preliminary",
+    "why_it_matters": "Therapeutic claims require IND-enabled GMP development, not cash-pay clinic economics.",
+    "recommended_expert_categories": ["Regulatory / ATMP", "Skeptical review"],
+    "citation_ids": ["fda-exosome-notification-2019", "fda-consumer-exosomes", "fda-exosome-alert-2019", "cdc-stem-cell-exosome"]
+  },
+  {
+    "id": "ev_manufacturing_not_plug_and_play",
+    "claim": "EV manufacturing is improving but remains a CMC-heavy, non-commodity process—not plug-and-play biologics manufacturing.",
+    "evidence_strength": "High",
+    "expert_validation_status": "pending",
+    "uncertainty_level": "Medium",
+    "confidence_state": "evidence-backed",
+    "revision_status": "preliminary",
+    "why_it_matters": "COGS, facility design, and comparability drive venture capital intensity and timeline risk.",
+    "recommended_expert_categories": ["GMP manufacturing", "Former company operators"],
+    "citation_ids": ["ahn-2022-manufacturing", "gimona-2017-manufacturing", "isev-tra-2025"]
+  },
+  {
+    "id": "isolation_defines_product",
+    "claim": "Isolation and purification method largely defines the therapeutic EV product identity.",
+    "evidence_strength": "High",
+    "expert_validation_status": "pending",
+    "uncertainty_level": "Low",
+    "confidence_state": "evidence-backed",
+    "revision_status": "preliminary",
+    "why_it_matters": "Process changes without comparability data are regulatory and investment red flags.",
+    "recommended_expert_categories": ["EV characterization", "GMP manufacturing"],
+    "citation_ids": ["willis-2017-potency", "misev2023"]
+  }
+]

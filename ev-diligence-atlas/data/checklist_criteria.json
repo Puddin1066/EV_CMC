@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cell_bank",
+    "label": "Defined source cell, MCB/WCB, controlled production state",
+    "weight": 20,
+    "description": "Traceable cell identity and banking per GMP expectations.",
+    "citation_ids": ["gimona-2017-manufacturing"],
+    "deal_breaker": true
+  },
+  {
+    "id": "potency_assay",
+    "label": "Mechanism-linked potency assay",
+    "weight": 25,
+    "description": "Potency linked to MOA—not decorative surrogate panels alone.",
+    "citation_ids": ["willis-2017-potency", "isev-regulatory-task-force"],
+    "deal_breaker": true
+  },
+  {
+    "id": "closed_process",
+    "label": "Scalable closed manufacturing process",
+    "weight": 20,
+    "description": "Defined isolation, comparability plan, and release testing.",
+    "citation_ids": ["ahn-2022-manufacturing"],
+    "deal_breaker": false
+  },
+  {
+    "id": "indication_fit",
+    "label": "Indication with plausible EV delivery advantage",
+    "weight": 20,
+    "description": "Local/targeted or differentiated delivery vs standard modalities.",
+    "citation_ids": ["nct04173650", "gimona-2017-manufacturing"],
+    "deal_breaker": false
+  },
+  {
+    "id": "red_flags",
+    "label": "No clinic-economics or vague 361 positioning",
+    "weight": 15,
+    "description": "Therapeutic claims require IND/GMP path; avoid unapproved clinic models.",
+    "citation_ids": ["fda-consumer-exosomes", "fda-exosome-notification-2019"],
+    "deal_breaker": true
+  }
+]

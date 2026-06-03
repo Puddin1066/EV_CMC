@@ -1,0 +1,51 @@
+[
+  {
+    "id": "topical-wound",
+    "use_case": "Topical/local wound healing EVs",
+    "practicality": "Moderate",
+    "rationale": "Local delivery, visible endpoints, lower systemic exposure; still needs potency and sterility.",
+    "citation_ids": ["aegle-agle102-pr", "nct04173650", "gimona-2017-manufacturing"]
+  },
+  {
+    "id": "ophthalmology",
+    "use_case": "Ophthalmology/local tissue repair",
+    "practicality": "Moderate",
+    "rationale": "Small volumes and local delivery help; formulation burden remains high.",
+    "citation_ids": ["gimona-2017-manufacturing"]
+  },
+  {
+    "id": "inhaled",
+    "use_case": "Inhaled EVs for lung injury",
+    "practicality": "Moderate-low",
+    "rationale": "Strong biology, but aerosol stability, dose, biodistribution, and inflammation risk matter.",
+    "citation_ids": ["nct04602104", "willis-2017-potency"]
+  },
+  {
+    "id": "systemic-msc",
+    "use_case": "Systemic anti-inflammatory MSC-EVs",
+    "practicality": "Low-moderate",
+    "rationale": "Large doses, unclear biodistribution, variable potency.",
+    "citation_ids": ["nct05354141", "willis-2017-potency"]
+  },
+  {
+    "id": "oncology-immune",
+    "use_case": "Oncology immune-modulating EVs",
+    "practicality": "Low-moderate",
+    "rationale": "High bar, complex tumor biology, hard clinical differentiation.",
+    "citation_ids": ["codiak-ch11-2023", "codiak-bankruptcy-context"]
+  },
+  {
+    "id": "engineered-delivery",
+    "use_case": "Engineered EV delivery of RNA/protein",
+    "practicality": "Moderate (capital-intensive)",
+    "rationale": "More drug-like, but must beat LNPs, AAV, conjugates, and other delivery technologies.",
+    "citation_ids": ["evox-deliverex", "evox-biorxiv-mrna-lnp"]
+  },
+  {
+    "id": "cosmetic",
+    "use_case": "Cosmetic/aesthetic exosomes",
+    "practicality": "Commercially active / regulatory-risky",
+    "rationale": "Demand exists, but claims, sourcing, and quality vary; not a therapeutic IND pathway.",
+    "citation_ids": ["fda-consumer-exosomes", "fda-exosome-notification-2019"]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "exoflo-ards",
+    "program": "ExoFlo",
+    "sponsor": "Direct Biologics",
+    "indication": "Moderate-to-severe ARDS",
+    "delivery_route": "Intravenous",
+    "phase": "Phase 3",
+    "status": "Recruiting",
+    "nct_id": "NCT05354141",
+    "practicality_tier": "Low-moderate",
+    "citation_ids": ["nct05354141"]
+  },
+  {
+    "id": "hmsc-exo-nebulizer",
+    "program": "hMSC-Exos nebulizer",
+    "sponsor": "Ruijin Hospital",
+    "indication": "ARDS",
+    "delivery_route": "Inhaled",
+    "phase": "Phase 1/2",
+    "status": "Completed",
+    "nct_id": "NCT04602104",
+    "practicality_tier": "Moderate-low",
+    "citation_ids": ["nct04602104"]
+  },
+  {
+    "id": "agle-102-rdeb",
+    "program": "AGLE-102",
+    "sponsor": "Aegle Therapeutics",
+    "indication": "Recessive dystrophic epidermolysis bullosa (wounds)",
+    "delivery_route": "Topical",
+    "phase": "Phase 1/2A",
+    "status": "Recruiting",
+    "nct_id": "NCT04173650",
+    "practicality_tier": "Moderate",
+    "citation_ids": ["nct04173650", "aegle-agle102-pr"]
+  }
+]

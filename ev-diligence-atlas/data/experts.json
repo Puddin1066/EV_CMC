@@ -1,0 +1,92 @@
+[
+  {
+    "id": "kenneth-witwer",
+    "name": "Kenneth Witwer",
+    "affiliation": "Johns Hopkins University / ISEV",
+    "category": ["EV standards", "characterization", "skeptical review"],
+    "relevance": "EV rigor, terminology, RNA cargo interpretation, and avoiding overclaiming.",
+    "contact_priority": "High",
+    "status": "not_contacted",
+    "conflict_note": "Verify current role and conflicts before outreach. Listed on ISEV-TRA committee.",
+    "validation_targets": ["potency_assay_ambiguity", "isolation_defines_product"],
+    "suggested_questions": [
+      "Which EV characterization claims are most often overstated in translational decks?",
+      "What minimum analytical package would make an EV therapeutic credible to regulators?"
+    ]
+  },
+  {
+    "id": "mario-gimona",
+    "name": "Mario Gimona",
+    "affiliation": "Paracelsus Medical University / ISEV Regulatory TF",
+    "category": ["GMP manufacturing", "MSC-EV biology"],
+    "relevance": "GMP MSC-EV manufacturing, release assays, and clinical translation experience.",
+    "contact_priority": "High",
+    "status": "not_contacted",
+    "conflict_note": "Author on key manufacturing review; disclose when requesting review.",
+    "validation_targets": ["ev_manufacturing_not_plug_and_play", "potency_assay_ambiguity"],
+    "suggested_questions": [
+      "What release testing panels have held up in real IND discussions for MSC-EV products?",
+      "Where do sponsors most often underestimate comparability burden?"
+    ]
+  },
+  {
+    "id": "stella-kourembanas",
+    "name": "Stella Kourembanas",
+    "affiliation": "Boston Children's Hospital / Harvard",
+    "category": ["MSC-EV biology", "clinical translation"],
+    "relevance": "MSC-EV potency, pulmonary applications, and fit-for-purpose assays.",
+    "contact_priority": "Medium",
+    "status": "not_contacted",
+    "conflict_note": "Co-author on Willis et al. potency review.",
+    "validation_targets": ["potency_assay_ambiguity", "local_topical_more_practical"],
+    "suggested_questions": [
+      "Which functional readouts are mechanism-linked vs decorative for MSC-EVs?",
+      "How should investors evaluate inhaled vs IV EV programs?"
+    ]
+  },
+  {
+    "id": "samir-el-andaloussi",
+    "name": "Samir El Andaloussi",
+    "affiliation": "University of Oxford",
+    "category": ["Engineered EV delivery", "drug delivery"],
+    "relevance": "Engineered EV loading, targeting, and competitive positioning vs LNPs.",
+    "contact_priority": "Medium",
+    "status": "not_contacted",
+    "conflict_note": "Verify competing interests in delivery platform companies.",
+    "validation_targets": ["engineered_ev_vs_lnp"],
+    "suggested_questions": [
+      "Under what disease and tissue contexts do EVs plausibly beat LNPs clinically?",
+      "What head-to-head data standard should investors require pre-Series B?"
+    ]
+  },
+  {
+    "id": "eva-rohde",
+    "name": "Eva Rohde",
+    "affiliation": "Paracelsus Medical University",
+    "category": ["GMP manufacturing", "MSC-EV biology"],
+    "relevance": "GMP process design, scale-up, and MSC-EV clinical manufacturing.",
+    "contact_priority": "High",
+    "status": "not_contacted",
+    "conflict_note": "Co-author Gimona 2017 manufacturing paper.",
+    "validation_targets": ["ev_manufacturing_not_plug_and_play"],
+    "suggested_questions": [
+      "What closed-process milestones matter for venture readiness?",
+      "Which COGS assumptions in EV decks are usually wrong?"
+    ]
+  },
+  {
+    "id": "clotilde-thery",
+    "name": "Clotilde Théry",
+    "affiliation": "Institut Curie / ISEV",
+    "category": ["EV standards", "characterization"],
+    "relevance": "MISEV standards, EV subtypes, and analytical rigor.",
+    "contact_priority": "Medium",
+    "status": "not_contacted",
+    "conflict_note": "MISEV2018 lead author.",
+    "validation_targets": ["isolation_defines_product", "potency_assay_ambiguity"],
+    "suggested_questions": [
+      "What MISEV2023 gaps do sponsors still ignore in CMC packages?",
+      "How should exosome vs EV language be enforced in investor materials?"
+    ]
+  }
+]

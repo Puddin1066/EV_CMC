@@ -1,0 +1,11 @@
+[
+  {
+    "id": "feedback-seed-001",
+    "expert_id": "kenneth-witwer",
+    "claim_id": "potency_assay_ambiguity",
+    "date": "2026-01-15",
+    "feedback_type": "illustrative_example",
+    "summary": "Example only: reviewers often flag potency assays that measure generic immunomodulation without linkage to intended MOA in the target indication.",
+    "source": "seed_example"
+  }
+]

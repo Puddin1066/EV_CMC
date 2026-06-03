@@ -1,0 +1,46 @@
+[
+  {
+    "id": "codiak",
+    "name": "Codiak Biosciences",
+    "story_arc": "Engineered exosome platform (engEx) for oncology and beyond",
+    "product_type": "Engineered exosomes",
+    "lesson": "Platform promise plus early signals may not overcome CMC complexity, oncology cost, and financing timelines.",
+    "failure_or_constraint_tags": ["platform", "oncology", "CMC", "financing"],
+    "era": "2022–2024",
+    "linked_claims": ["ev_manufacturing_not_plug_and_play"],
+    "citation_ids": ["codiak-ch11-2023", "codiak-press-ch11", "codiak-bankruptcy-context"]
+  },
+  {
+    "id": "capricor",
+    "name": "Capricor Therapeutics",
+    "story_arc": "Cell therapy with paracrine/EV-mediated mechanism (deramiocel)",
+    "product_type": "Allogeneic cardiosphere-derived cells",
+    "lesson": "Paracrine and EV-mediated biology may be clinically relevant, but late-stage products still face conventional evidence and CMC review risk.",
+    "failure_or_constraint_tags": ["regulatory", "CMC", "cell_therapy"],
+    "era": "2024–2026",
+    "linked_claims": [],
+    "citation_ids": ["capricor-bla-2024", "capricor-crl-2025"]
+  },
+  {
+    "id": "aegle",
+    "name": "Aegle Therapeutics",
+    "story_arc": "Topical native MSC-EV for rare dermatology",
+    "product_type": "Topical allogeneic EV (AGLE-102)",
+    "lesson": "Local rare-disease wound applications may be more practical than broad systemic regenerative claims.",
+    "failure_or_constraint_tags": ["local_delivery", "rare_disease"],
+    "era": "2024–2026",
+    "linked_claims": ["local_topical_more_practical"],
+    "citation_ids": ["aegle-agle102-pr", "nct04173650"]
+  },
+  {
+    "id": "evox",
+    "name": "Evox Therapeutics",
+    "story_arc": "Engineered EV delivery (DeliverEX / ExoEdit)",
+    "product_type": "Engineered EV drug delivery",
+    "lesson": "Engineered EV delivery is scientifically compelling but must compete with LNPs, AAV, viral vectors, and conjugates.",
+    "failure_or_constraint_tags": ["engineered", "delivery", "capital_intensive"],
+    "era": "2024–2026",
+    "linked_claims": ["engineered_ev_vs_lnp"],
+    "citation_ids": ["evox-deliverex", "evox-biorxiv-mrna-lnp"]
+  }
+]
